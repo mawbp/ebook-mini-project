@@ -24,5 +24,5 @@ document.getElementById("cek").addEventListener("click", function(){
         tombol.textContent = "Cek Jawaban";
         hasil.textContent = "Selamat menebak!";
         document.getElementById("tebakan").value = "";
-    }  
+    }
 })
